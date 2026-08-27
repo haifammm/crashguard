@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F8FAFC;
+    color: #3E3749;
+    font-family: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom Clean Medical Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #739DB5;
+}
+
+/* ECG Pulse Line Animation */
+@keyframes ecgPulse {
+  0% {
+    stroke-dashoffset: 600;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-ecg {
+  stroke-dasharray: 600;
+  animation: ecgPulse 3s linear infinite;
+}
+
+/* Hospital Map Route Animation */
+@keyframes routeFlow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-route {
+  stroke-dasharray: 6 6;
+  animation: routeFlow 1s linear infinite;
+}
+
+/* Drawer Slide Simulation Shadow */
+.drawer-open-shadow {
+  box-shadow: 0 16px 32px -6px rgba(58, 16, 91, 0.25), 0 0 0 2px #3A105B;
+}
+
+/* RFID Pulse Waves */
+@keyframes rfidWave {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+.animate-rfid-wave {
+  animation: rfidWave 1.8s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
+
