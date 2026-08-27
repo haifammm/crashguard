@@ -47,7 +47,7 @@ export const Header: React.FC = () => {
     switch (tab) {
       case 'dashboard': return { title: 'CrashGuard Dashboard', subtitle: 'Monitor crash cart readiness and Code Blue activity at a glance.' };
       case 'smart_carts': return { title: 'Smart Crash Carts', subtitle: 'Fleet status, readiness scores, and sensor connectivity.' };
-      case 'digital_twin': return { title: 'Digital Twin', subtitle: 'Live view of Crash Cart #02' };
+      case 'digital_twin': return { title: 'Live Tracking', subtitle: 'Live 3D drawer and sensor telemetry for Crash Cart #02' };
       case 'verification': return { title: 'Verify Item', subtitle: 'RFID & Barcode standardized location verification.' };
       case 'inventory': return { title: 'Inventory & Supplies', subtitle: 'Track every medication and supply inside each crash cart.' };
       case 'expiration': return { title: 'Expiration Monitoring', subtitle: 'Proactive replacement for expiring & expired medications.' };

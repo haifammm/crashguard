@@ -138,7 +138,7 @@ export const CrashCartReadinessSection: React.FC = () => {
                   }`}
                 >
                   <Eye className="w-3.5 h-3.5" />
-                  <span>View Twin</span>
+                  <span>Live Tracking</span>
                 </button>
               </div>
             </div>

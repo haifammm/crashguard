@@ -53,8 +53,8 @@ async function run() {
   await sleep(400);
   await page.screenshot({ path: path.join(SCREENSHOT_DIR, '02_smart_crash_carts_fleet.png'), fullPage: false });
 
-  console.log('📸 3. Capturing Digital Twin (Closed Chassis)...');
-  await navigateTo('Digital Twin');
+  console.log('📸 3. Capturing Live Tracking (Closed Chassis)...');
+  await navigateTo('Live Tracking');
   await sleep(600);
   await page.screenshot({ path: path.join(SCREENSHOT_DIR, '03_digital_twin_cart02_overview.png'), fullPage: false });
 

@@ -140,7 +140,7 @@ export const SmartCrashCartsPage: React.FC = () => {
                   className="py-2 px-3 bg-[#3A105B] hover:bg-[#3A105B]/90 text-white font-semibold text-xs rounded-xl flex items-center justify-center gap-1.5 transition-colors shadow-xs"
                 >
                   <Eye className="w-3.5 h-3.5" />
-                  <span>Digital Twin</span>
+                  <span>Live Tracking</span>
                 </button>
 
                 <button

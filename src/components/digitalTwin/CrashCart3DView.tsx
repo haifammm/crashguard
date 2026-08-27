@@ -324,7 +324,7 @@ export const CrashCart3DView: React.FC<CrashCart3DViewProps> = ({ isMini = false
               onClick={onOpenFull}
               className="mt-3 w-full py-2 bg-[#EEF4F8] hover:bg-[#3A105B] text-[#3A105B] hover:text-white text-xs font-bold rounded-xl flex items-center justify-center gap-1.5 transition-colors border border-[#739DB5]/30"
             >
-              <span>Open Dedicated Digital Twin View</span>
+              <span>Open Dedicated Live Tracking View</span>
               <ChevronRight className="w-4 h-4" />
             </button>
           )}

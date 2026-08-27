@@ -46,7 +46,7 @@ export const RestockingPage: React.FC = () => {
           onClick={() => setCurrentTab('digital_twin')}
           className="px-4 py-2 bg-[#EEF4F8] hover:bg-[#739DB5]/20 text-[#3A105B] rounded-xl text-xs font-semibold flex items-center gap-2 transition-colors border border-[#739DB5]/30"
         >
-          <span>Open Digital Twin</span>
+          <span>Open Live Tracking</span>
           <ArrowRight className="w-3.5 h-3.5" />
         </button>
       </div>

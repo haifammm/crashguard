@@ -43,7 +43,7 @@ export const Sidebar: React.FC = () => {
   const navItems: NavItem[] = [
     { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { id: 'smart_carts', label: 'Smart Crash Carts', icon: Activity, badge: '5' },
-    { id: 'digital_twin', label: 'Digital Twin', icon: Layers },
+    { id: 'digital_twin', label: 'Live Tracking', icon: Layers },
     { id: 'inventory', label: 'Inventory & Verify', icon: Package },
     { 
       id: 'alerts', 

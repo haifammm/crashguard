@@ -17,7 +17,7 @@ export const AlertsPage: React.FC = () => {
       setCurrentTab('restocking');
     } else if (alert.actionType === 'replace' || alert.actionLabel === 'View Item') {
       setCurrentTab('inventory');
-    } else if (alert.actionType === 'relocate' || alert.actionLabel === 'Open Digital Twin') {
+    } else if (alert.actionType === 'relocate' || alert.actionLabel === 'Open Live Tracking') {
       setSelectedCartId(alert.cartId);
       setCurrentTab('digital_twin');
     } else {
@@ -115,7 +115,7 @@ export const AlertsPage: React.FC = () => {
                     onClick={() => handleAction(alert)}
                     className="px-4 py-2 bg-[#3A105B] hover:bg-[#3A105B]/90 text-white rounded-xl text-xs font-bold shadow-sm transition-all"
                   >
-                    {alert.actionLabel || (isLowStock ? 'Create Restocking Request' : isExpiring ? 'View Item' : 'Open Digital Twin')}
+                    {alert.actionLabel || (isLowStock ? 'Create Restocking Request' : isExpiring ? 'View Item' : 'Open Live Tracking')}
                   </button>
                 </div>
               </div>

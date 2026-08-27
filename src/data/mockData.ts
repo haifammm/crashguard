@@ -643,7 +643,7 @@ export const initialAlerts: SystemAlert[] = [
     drawer: 'Drawer 3 — Circulation',
     slot: 'A1',
     timestamp: '25m ago',
-    actionLabel: 'Open Digital Twin',
+    actionLabel: 'Open Live Tracking',
     actionType: 'relocate'
   },
   {

@@ -27,7 +27,7 @@ export const DigitalTwinPage: React.FC = () => {
       <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-3">
-            <h1 className="text-2xl font-bold text-[#3A105B]">Digital Twin</h1>
+            <h1 className="text-2xl font-bold text-[#3A105B]">Live Tracking</h1>
             <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[#EEF4F8] text-[#739DB5] border border-[#739DB5]/30">
               Live Hardware Sync
             </span>
